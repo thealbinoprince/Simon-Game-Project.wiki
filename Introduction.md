@@ -1,1 +1,1 @@
-Welcome to the Simon-Game-Project wiki!
+For this final project, we had to design and build a Simon Says game with the Arduino circuit kit. We had to follow seven different steps, and some of these steps had to be done through a website called TinkerCAD. We also had to use the experience that we obtained through completion of six of the steps. In the seventh and final step, we used that experience to produce our final design.
