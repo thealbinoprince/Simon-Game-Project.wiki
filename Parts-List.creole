@@ -1,0 +1,12 @@
+The parts used for the Simon Game project are as follows:
+
+1  Arduino Uno R3 (or  a similar board)
+1  small breadboard
+1  red LED
+1  yellow LED
+1  blue LED
+3  330 ohm resistors
+3  buttons
+3  10K ohm resistors
+1  buzzer
+multiple wires
