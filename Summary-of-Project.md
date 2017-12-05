@@ -1,1 +1,1 @@
-Summary goes here
+The final project is a Simon Says game using an Arduino Starter kit. The circuit and code would allow the player to play Simon Says. A sequence of the LEDs would play and sound, and the player must press the buttons that correspond to the LEDs that lit up. If they got it right, then they would get to play again, but with an additional LED lighting up. If they got it wrong, there would be a sound to tell the player they had lost.
