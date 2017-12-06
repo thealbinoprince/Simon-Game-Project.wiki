@@ -6,3 +6,6 @@ Step #5-7: Software - Randomly Turn on LEDs, User Input, Final Game Progression 
 
 Final Physical Board
 ![Photo of project](https://i.imgur.com/5naYuaW.jpg)
+
+Final Project Schematic Design
+![Final Project Schematic Design](https://imgur.com/a/rEXWV)
