@@ -8,4 +8,4 @@ Final Physical Board
 ![Photo of project](https://i.imgur.com/5naYuaW.jpg)
 
 Final Project Schematic Design
-![](https://imgur.com/a/rEXWV)
+![Schematic Diagram](https://ibb.co/cjkoKb)
